@@ -75,7 +75,7 @@ The wallet was identified from the **leaderboard**, i.e. because it is profitabl
 2. **Publication bias.** Wallets that blew up are not on the leaderboard. The observed path is conditional on survival.
 3. **Regime bias.** The wallet's large-ticket phase is 15 days old. It may be a hot streak, not a persistent skill.
 
-The small-ticket edge is more robust — 2,014 pre-deposit small-ticket (≤$50) lots, consistent post-deposit, cluster bootstrap excludes zero — but even that is conditional on the wallet's survival and on the copier's ability to observe the signals.
+The small-ticket edge is more robust — 2,014 pre-deposit **pre-game** ≤$50 lots, consistent post-deposit, cluster bootstrap excludes zero — but even that is conditional on the wallet's survival and on the copier's ability to observe the signals.
 
 ## 8.5 Edge decay and copy crowding
 

@@ -146,7 +146,7 @@ All seeds are fixed in code. Re-running the scripts on the same `lots_enriched.j
 
 ## 9.8 Integrity and hashes
 
-`hashes.txt` contains SHA-256 for every raw and normalized artifact. `hashes_scripts.txt` contains SHA-256 for every script and report. To verify:
+`hashes.txt` contains SHA-256 for the consolidated raw and normalized artifacts. Individual API page bodies are hashed separately in `raw/manifest.jsonl` (`content_sha256`). `hashes_scripts.txt` contains SHA-256 for every script, report, and the frozen config. To verify:
 
 ```powershell
 Get-FileHash normalized\lots_enriched.jsonl -Algorithm SHA256

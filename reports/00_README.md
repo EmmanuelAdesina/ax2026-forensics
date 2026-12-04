@@ -64,7 +64,7 @@ scripts/                        all analysis code (stdlib + Decimal)
 normalized/                     normalized ledgers (JSONL)
 raw/                            raw API responses + manifest
 config/investigation.json       frozen parameters (wallet, snapshot, fees, thresholds)
-hashes.txt                      SHA-256 of every raw/normalized artifact
+hashes.txt                      SHA-256 of consolidated raw/normalized artifacts
 hashes_scripts.txt              SHA-256 of scripts and reports
 logs_*.txt                      full run logs for every table in the reports
 ```

@@ -38,7 +38,7 @@ The wallet's equity at each trade ranges from ~$5,000 (pre-deposit) to ~$900,000
 | Metric | Result |
 |---|---:|
 | Lots with scaled target ≥ 5-share minimum | **1 / 2,930 (0.03%)** |
-| Median scaled target / minimum ticket | **0.8%** |
+| Median scaled target / minimum ticket | **0.81%** |
 | 90th percentile scaled target / minimum ticket | 1.6% |
 | Max scaled target / minimum ticket | 2.23× |
 | Executed bets | **1** |
