@@ -181,3 +181,5 @@ A **$500+** minimum-ticket copier is conditionally viable in-sample (+190.1%, 10
 **Recommendation:** do not deploy $20 to this strategy. If the signal is to be pursued, capitalize it at **$500–$2,500**, run the 30-day shadow protocol in §10.6, and treat failure as the default outcome until the forward data says otherwise.
 
 **$50 follow-up:** Report 11 tests the obvious intermediate. $50 is materially better than $20 — 41.7% coverage, 51.4% max drawdown, and all four walk-forward starts positive — but it still fails the coverage and drawdown tests. It is a reasonable **shadow-test** bankroll, not a replication, and it does not move the $500 minimum.
+
+**$100 follow-up:** Report 12 tests the next level. $100 reaches **80.0%** coverage and **39.8%** max drawdown, and all four walk-forward starts finish positive with 23–34% drawdowns. It is the first credible shadow-test size, but exact scaling still clears the minimum on only **0.96%** of fills, and it remains below the $500 full-coverage threshold.

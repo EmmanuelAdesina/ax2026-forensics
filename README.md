@@ -26,7 +26,9 @@ The wallet is real and so is the profit: **$404,815.93** deposited, **$1.71M** t
 
 At $20 the strategy is a path-selected sampler of a large-ticket bettor's signals. It can produce impressive in-sample percentages, but only by taking a quarter of the signals, surviving a 95% drawdown, and depending on sub-cent execution luck.
 
-At **$50** the picture improves materially — 41.7% coverage, 51.4% max drawdown, and all four walk-forward starts finish positive — but it still fails the coverage and drawdown tests. See [Report 11](reports/11_fifty_dollar_followup.md). The minimum viable capital remains **≈$500**.
+At **$50** the picture improves materially — 41.7% coverage, 51.4% max drawdown, and all four walk-forward starts finish positive — but it still fails the coverage and drawdown tests. See [Report 11](reports/11_fifty_dollar_followup.md).
+
+At **$100** coverage reaches **80.0%**, the full-path drawdown falls to **39.8%**, and all four walk-forward starts finish positive with 23–34% drawdowns. It is the first credible **shadow-test** size, but exact scaling still clears the 5-share minimum on only **0.96%** of fills. See [Report 12](reports/12_hundred_dollar_followup.md). The minimum viable capital remains **≈$500**.
 
 ## Reports
 
@@ -43,6 +45,7 @@ At **$50** the picture improves materially — 41.7% coverage, 51.4% max drawdow
 | 9 | [Reproducibility Package](reports/09_reproducibility_package.md) | Scripts, seeds, hashes, audit checklist |
 | 10 | [Final Decision](reports/10_final_decision.md) | Verdict, conditional $500+ path, shadow-validation protocol |
 | 11 | [$50 Follow-Up](reports/11_fifty_dollar_followup.md) | $50 improves survival but still fails coverage and drawdown |
+| 12 | [$100 Follow-Up](reports/12_hundred_dollar_followup.md) | $100 is the first credible shadow-test size; still not a replication |
 
 Start with [reports/00_README.md](reports/00_README.md) for the package index.
 

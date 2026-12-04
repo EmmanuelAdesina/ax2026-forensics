@@ -24,6 +24,7 @@
 | 9 | [Reproducibility Package](09_reproducibility_package.md) | Scripts, hashes, run order, and known limitations; Python instead of Rust, documented as a deviation. |
 | 10 | [Final Decision](10_final_decision.md) | **NOT REPLICABLE at $20**; conditional $500+ research path specified with pre-registered shadow criteria. |
 | 11 | [$50 Follow-Up](11_fifty_dollar_followup.md) | **Still not replicable at $50**, but materially better: 41.7% coverage, 51.4% max DD, all four walk-forward starts positive. |
+| 12 | [$100 Follow-Up](12_hundred_dollar_followup.md) | **First level that looks like a strategy**, but still not a replication: 80.0% coverage, 39.8% max DD, 0.96% exact-scaling feasibility. |
 
 ---
 
@@ -62,6 +63,7 @@ reports/
   09_reproducibility_package.md
   10_final_decision.md
   11_fifty_dollar_followup.md
+  12_hundred_dollar_followup.md
 scripts/                        all analysis code (stdlib + Decimal)
 normalized/                     normalized ledgers (JSONL)
 raw/                            raw API responses + manifest

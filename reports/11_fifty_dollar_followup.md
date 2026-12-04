@@ -107,4 +107,4 @@ $50 fixes the **ruin** problem but not the **coverage** or **drawdown** problem.
 
 **$50 is materially better than $20, but it is still NOT REPLICABLE as a replication of the wallet.** It takes 41.7% of pre-game signals, draws down 51.4%, and exact scaling still clears the minimum on only 0.38% of fills. The improvement is real: $50 survives all four walk-forward starts and no longer ruins on sub-cent slippage. That makes it a reasonable **shadow-test bankroll**, not a strategy that reproduces the wallet's economics.
 
-The minimum viable capital remains **≈$500**; the $50 result does not move that threshold.
+The minimum viable capital remains **≈$500**; the $50 result does not move that threshold. The **$100** extension is in Report 12: it reaches 80.0% coverage and 39.8% max drawdown, and is the first credible shadow-test size.
