@@ -15,7 +15,7 @@ The verdict was fixed before the final simulation run:
 | Condition | Result | Pass? |
 |---|---|---|
 | Can a $20 account place the wallet's positions at proportional size? | 1 of 2,930 signals clears the 5-share minimum; median scaled target is 0.81% of the minimum | **No** |
-| If it copies at the minimum instead, does it take enough signals to track the strategy? | 703 of 2,713 pre-game lots (25.9%); 344 of 2,713 (12.7%) in the ≤$50 subset | **No** |
+| If it copies at the minimum instead, does it take enough signals to track the strategy? | 703 of 2,713 pre-game lots (25.9%); 344 of 2,266 ≤$50 lots (15.2%) | **No** |
 | Does the feasible $20 path survive ordinary drawdown? | Falls to **$0.99** (−95.2%) on the historical path; two of four walk-forward starts end below $1 | **No** |
 | Is the result robust to execution? | A **0.5¢** price difference flips the ≤$50 outcome from **+634.7%** to **−97.9%** | **No** |
 | Is the positive segment statistically distinguishable from zero? | ≤$10: CI **−8.5% to +24.7%** (includes zero); ≤$50: CI **+2.2% to +26.3%** but 95.2% drawdown | **Only at ≤$50, and not survivable at $20** |
@@ -52,7 +52,7 @@ The wallet's equity at trade ranges from ~$5,000 pre-deposit to ~$900,000 post-d
 
 ### 2. Minimum-ticket copying is capital-starved
 
-At $20, the min-ticket copier executes **703 of 2,713 pre-game signals (25.9%)**, or **344 (12.7%)** in the ≤$50 subset. Which signals it takes is determined by whether cash happens to be free, not by edge. That is a path-selected sample, not the strategy.
+At $20, the min-ticket copier executes **703 of 2,713 pre-game signals (25.9%)**, or **344 of the 2,266 ≤$50 lots (15.2%)**. Which signals it takes is determined by whether cash happens to be free, not by edge. That is a path-selected sample, not the strategy.
 
 ### 3. The feasible path is near-ruin
 
@@ -179,3 +179,5 @@ The wallet is real, the profit is real, and the signal is public. But the strate
 A **$500+** minimum-ticket copier is conditionally viable in-sample (+190.1%, 10.6% max drawdown) and is worth a pre-registered 30-day shadow test. That is a different strategy, with different capital, different risk, and no forward evidence. It does not make the $20 case replicable.
 
 **Recommendation:** do not deploy $20 to this strategy. If the signal is to be pursued, capitalize it at **$500–$2,500**, run the 30-day shadow protocol in §10.6, and treat failure as the default outcome until the forward data says otherwise.
+
+**$50 follow-up:** Report 11 tests the obvious intermediate. $50 is materially better than $20 — 41.7% coverage, 51.4% max drawdown, and all four walk-forward starts positive — but it still fails the coverage and drawdown tests. It is a reasonable **shadow-test** bankroll, not a replication, and it does not move the $500 minimum.

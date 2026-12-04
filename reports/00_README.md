@@ -18,11 +18,12 @@
 | 3 | [Execution Forensics](03_execution_forensics.md) | 100% BUY, 100% hold-to-resolution, 2,928/2,930 fills pay taker fees; on-chain decode confirms taker role. |
 | 4 | [Strategy Reconstruction](04_strategy_reconstruction.md) | Pre-game sports probability forecasting, 92.6% of entries before game start, no exits, size concentrated after the $400k deposit. |
 | 5 | [Edge Attribution](05_edge_attribution.md) | Genuine but heterogeneous forecasting edge (+17.4 points dollar-weighted, CI +4.1 to +26.3); 93.7% of token-level net PnL comes from the top 10 tokens, and ex-top-10 is only +$32k. |
-| 6 | [$20 Study](06_twenty_dollar_study.md) | Exact proportional copy is infeasible (1/2,930 signals); minimum-ticket copy reaches $147–$417 in-sample but suffers a **95.2% drawdown to $0.99** and takes 12.7–25.9% of signals. |
+| 6 | [$20 Study](06_twenty_dollar_study.md) | Exact proportional copy is infeasible (1/2,930 signals); minimum-ticket copy reaches $147–$417 in-sample but suffers a **95.2% drawdown to $0.99** and takes 15.2–25.9% of its universe. |
 | 7 | [Minimum Capital](07_minimum_capital.md) | Full executable minimum-ticket coverage needs **≈$500**; $20 is 25× undercapitalized. |
 | 8 | [Risk Assessment](08_risk_assessment.md) | Near-ruin path, concentration, survivorship, latency/adverse selection, and missing forward validation dominate the case. |
 | 9 | [Reproducibility Package](09_reproducibility_package.md) | Scripts, hashes, run order, and known limitations; Python instead of Rust, documented as a deviation. |
 | 10 | [Final Decision](10_final_decision.md) | **NOT REPLICABLE at $20**; conditional $500+ research path specified with pre-registered shadow criteria. |
+| 11 | [$50 Follow-Up](11_fifty_dollar_followup.md) | **Still not replicable at $50**, but materially better: 41.7% coverage, 51.4% max DD, all four walk-forward starts positive. |
 
 ---
 
@@ -37,7 +38,7 @@ But the profit is not a $20 strategy:
 - Before the **$400k deposit on Nov 19**, the wallet's own $5k-scale trading made **+$426 on $9,580 turnover (+4.4%)** across 2,138 tickets. The small-ticket edge was real but dollar-small.
 - The $517k was made after the deposit, in large tickets (median post-deposit ticket **$244**; p90 **$5,655**; max **$103,105**), concentrated in the 11 days from Nov 21 to Dec 1.
 - A $20 account cannot place those tickets. The exact-scaling simulation could execute **1 of 2,930** signals.
-- The minimum-ticket version at $20 takes **25.9%** of pre-game signals (12.7% of the ≤$50 subset), and its historical path fell to **$0.99** (a **95.2% drawdown**) before recovering. That is near-ruin, not a viable strategy.
+- The minimum-ticket version at $20 takes **25.9%** of pre-game signals (15.2% of the ≤$50 universe), and its historical path fell to **$0.99** (a **95.2% drawdown**) before recovering. That is near-ruin, not a viable strategy.
 - The only segment that is both executable at $20 and statistically positive — wallet tickets **≤$50** — still requires surviving that near-ruin; the truly low-impact **≤$10** segment's edge is **not** distinguishable from zero (bootstrap CI −8.5% to +24.7%).
 - Full **executable** minimum-ticket coverage needs **≈$500**, 25× the stated bankroll. At $500 the same signal stream returns **+190.1%** in-sample with a **10.6%** max drawdown — a different, capacity-feasible strategy, not a $20 replication.
 
@@ -60,6 +61,7 @@ reports/
   08_risk_assessment.md
   09_reproducibility_package.md
   10_final_decision.md
+  11_fifty_dollar_followup.md
 scripts/                        all analysis code (stdlib + Decimal)
 normalized/                     normalized ledgers (JSONL)
 raw/                            raw API responses + manifest

@@ -94,7 +94,7 @@ The earlier draft reported 33 “minimum size” skips. Those were a floating-po
 | ≤ $1,000 | 526 | $287.30 | +1,336.5% | 95.2% | 1,955 | +19.7% | 61.8% | — |
 | All | 703 | $388.87 | +1,844.3% | 95.2% | 1,993 | +20.3% | 62.2% | +8.8% to +31.1% |
 
-The **≤$10** segment — the only one where the wallet's own ticket is small enough that price impact is negligible — has a positive point estimate but a confidence interval that **includes zero**. The **≤$50** segment is statistically positive, but it is still a capital-constrained **12.7%** sample of pre-game lots, and it carries the same 95.2% drawdown.
+The **≤$10** segment — the only one where the wallet's own ticket is small enough that price impact is negligible — has a positive point estimate but a confidence interval that **includes zero**. The **≤$50** segment is statistically positive, but it is still a capital-constrained **15.2%** sample of the 2,266 ≤$50 lots (12.7% of all pre-game lots), and it carries the same 95.2% drawdown.
 
 ### The equity path (≤$50 strategy)
 
@@ -196,7 +196,7 @@ The min-ticket strategy equal-weights every signal at 5 shares. The wallet's **u
 
 But three things break the replication:
 
-1. **Capital scarcity.** At $20, you take 25.9% of pre-game signals (12.7% of the ≤$50 subset), not all of them. The subset is chosen by whichever signals arrive when cash is free — not by edge.
+1. **Capital scarcity.** At $20, you take 25.9% of pre-game signals (15.2% of the ≤$50 universe), not all of them. The subset is chosen by whichever signals arrive when cash is free — not by edge.
 2. **Near-ruin.** The historical path falls to $0.99. The terminal value requires continuing to bet after a 95% loss.
 3. **Path chaos.** A 0.5¢ price difference flips the outcome from +635% to −98%. The result is not robust to execution.
 

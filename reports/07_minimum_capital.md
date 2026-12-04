@@ -22,7 +22,7 @@ Deterministic replay of the pre-game minimum-ticket strategy at increasing start
 | $10,000 | 2,696 | 99.4% | $10,950.68 | +9.5% | 0.6% |
 | $25,000 | 2,696 | 99.4% | $25,950.68 | +3.8% | 0.2% |
 
-The remaining **17 lots** are not executable: their resolution timestamp is at or before the fill timestamp (late Dec 3 entries in markets that were already resolving). At $500 there are **zero capital skips**. “100% coverage” in this report means **100% of executable signals**, or 99.4% of all pre-game lots.
+The remaining **17 lots** are not executable: their resolution timestamp is at or before the fill timestamp (late Dec 3 entries in markets that were already resolving). At $500 there are **zero capital skips**. “100% coverage” in this report means **100% of executable signals**, or 99.4% of all pre-game lots. The $50 row is examined separately in Report 11.
 
 **The capacity curve is steep at the bottom.** At $20 you take 25.9% of signals; at $100 you take 80.0%; at $500 you take 99.4%. The drawdown falls from 95.2% to 10.6% over the same range. The binding constraint is **concurrency**, not total turnover: with ~20 positions open at ~$2.50 each, you need ~$50 of working capital, plus a buffer for losing streaks. $500 provides that buffer; $20 does not.
 
