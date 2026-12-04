@@ -1,0 +1,172 @@
+{
+  "schema_version": "ax2026-forensics/1.0",
+  "frozen_at_utc": "2026-12-04T00:00:00Z",
+  "subject": {
+    "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "display_name": "ax2026",
+    "identity_source": "Polymarket Data API v2 leaderboard (all-time), user_name field"
+  },
+  "snapshot": {
+    "data_cutoff_utc": "2026-12-03T23:52:00Z",
+    "last_activity_utc": "2026-12-03T23:50:45Z",
+    "last_activity_epoch": 1796333194,
+    "simulation_end_epoch": 1796341845,
+    "official_stats_timestamp_epoch": 1796338738
+  },
+  "data_sources": {
+    "primary": "https://data-api.polymarket.com/v2",
+    "gamma": "https://gamma-api.polymarket.com",
+    "onchain_rpc": "https://polygon.drpc.org",
+    "third_party_supplementary": [
+      "pmwallets",
+      "vike"
+    ],
+    "endpoints": [
+      "/v2/activity",
+      "/v2/trades",
+      "/v2/positions",
+      "/v2/user-stats",
+      "/v2/user-pnl",
+      "/v2/value",
+      "/v2/user-volume",
+      "/v2/leaderboard"
+    ],
+    "note": "Unversioned Data API endpoints return HTTP 410 and are not used."
+  },
+  "dataset": {
+    "activity_rows": 4241,
+    "fills": 2930,
+    "closed_positions": 1277,
+    "open_positions": 837,
+    "redeemable_positions": 820,
+    "markets": 2006,
+    "unique_conditions": 2006,
+    "unique_outcome_tokens": 2114,
+    "redemptions": 1276,
+    "deposits": 7,
+    "duplicate_activity_rows": 0,
+    "sell_events": 0
+  },
+  "accounting": {
+    "deposits_usdc": "404815.926496",
+    "buy_notional_usdc": "1711200.079884",
+    "gross_cost_usdc": "1670521.9802849930231764",
+    "fees_usdc": "40678.0995990069768236",
+    "official_fees_usdc": "40389.27354",
+    "redemptions_usdc": "2221406.639165",
+    "final_cash_usdc": "915022.485777",
+    "active_positions_usdc": "1621.7238",
+    "final_equity_usdc": "916644.205777",
+    "net_pnl_usdc": "511828.279281",
+    "official_position_pnl_usdc": "511818.586491",
+    "reconciliation_delta_usdc": "9.69279",
+    "precision": "Decimal, 40 significant digits"
+  },
+  "execution_model": {
+    "min_order_shares": "5",
+    "tick_size_modes": {
+      "0.001": 2897,
+      "0.01": 33
+    },
+    "fee_formula": "fee = rate * p * (1 - p) * shares",
+    "fee_rate_modes": {
+      "0.05": 2851,
+      "0.03": 76,
+      "0.00": 3
+    },
+    "wallet_role": "taker",
+    "wallet_exits": "hold to resolution; no sells, merges, splits, or conversions",
+    "taker_fee_example_tx": "0xd4bcaa65751701c5ee7cd4c485f70b50b02d2a0ae4e903e173473779c548e031"
+  },
+  "simulation": {
+    "starting_capital_usdc": "20",
+    "copy_mode_primary": "minimum 5-share ticket on every selected signal",
+    "copy_mode_secondary": "exact proportional scaling: target = wallet_ticket * 20 / wallet_equity_at_trade",
+    "resolution_rule_winners": "min(wallet_redemption_ts, game_start_ts + 4h), floored at fill_ts + 30m",
+    "resolution_rule_losers": "wallet position last-event timestamp",
+    "synthetic_end_rule": "positions unresolved by simulation_end_epoch settle at current_price",
+    "drawdown_mark": "cash + open positions at cost",
+    "slippage_grid_cents": [0, 0.5, 1, 2, 3, 5],
+    "monte_carlo_paths": 20000,
+    "monte_carlo_seed": 4242,
+    "bootstrap_seed": 1234,
+    "random_benchmark_seed": 2026,
+    "walk_forward_starts": [
+      "2026-11-17",
+      "2026-11-19",
+      "2026-11-21",
+      "2026-11-24"
+    ]
+  },
+  "classification": {
+    "pregame_rule": "fill_ts < game_start_ts",
+    "ticket_size_bands_usdc": [10, 50, 100, 250, 1000, 10000],
+    "categories": [
+      "NFL",
+      "NHL",
+      "NBA",
+      "Soccer",
+      "College Football",
+      "Tennis",
+      "Esports-CS2",
+      "Esports-Dota",
+      "Esports-LoL",
+      "Esports-Valorant",
+      "UFC/Boxing",
+      "Other"
+    ]
+  },
+  "verdict": {
+    "at_20_usdc": "NOT REPLICABLE",
+    "minimum_executable_capital_usdc": "500",
+    "minimum_executable_coverage_pct": 99.4,
+    "conditional_path": "minimum-ticket signal copier at >= $500; separate strategy, not a replication of the wallet's large-ticket economics",
+    "confidence_basis": "cash-identity reconciliation, 2,930-fill execution archive, event-cluster bootstrap, 20k-path Monte Carlo, four walk-forward starts, six-level slippage sensitivity"
+  },
+  "shadow_validation": {
+    "status": "pre-registered, not yet run",
+    "duration_days": 30,
+    "minimum_bets": 100,
+    "capital_usdc": "500",
+    "universe": "pre-game only; all categories; wallet ticket <= $50",
+    "entry": "5-share minimum at first observable price within 60s of wallet fill; skip if price moved > 2 cents",
+    "exit": "hold to resolution; redeem within 24h of settlement",
+    "pass_criteria": [
+      "at least 100 resolved bets",
+      "per-bet ROI 95% bootstrap CI lower bound > 0",
+      "max drawdown < 25%",
+      "no single bet > 5% of bankroll",
+      "fee and slippage reconciled within 5% of modeled"
+    ],
+    "fail_criteria": [
+      "per-bet ROI point estimate <= 0 after 100 bets",
+      "max drawdown >= 40%",
+      "median observed slippage > 2 cents",
+      "wallet stops trading for 7 consecutive days"
+    ],
+    "decision_rule": "PASS promotes to a second 30-day stage at the same size; FAIL closes the path. No discretionary override."
+  },
+  "deviations": [
+    {
+      "item": "implementation language",
+      "requested": "Rust",
+      "actual": "Python 3.13 (stdlib only)",
+      "reason": "no Rust toolchain or existing Rust repository on the machine; Python chosen to avoid an unverifiable dependency install",
+      "impact": "none on the economic result; the pipeline is deterministic and file-based"
+    },
+    {
+      "item": "order-book reconstruction",
+      "requested": "execution forensics",
+      "actual": "fill prices plus fixed-slippage perturbations; no historical L2 book",
+      "reason": "Polymarket does not expose historical order-book snapshots through the public API",
+      "impact": "latency and adverse selection are bounded by scenario tests, not measured"
+    },
+    {
+      "item": "redemption timing",
+      "requested": "exact cash timing",
+      "actual": "winners capped at game_start + 4h, floored at fill + 30m",
+      "reason": "wallet batch-redemptions up to 18 days late would distort a copier's capital path",
+      "impact": "small; losers return zero and winners are capped, not extended"
+    }
+  ]
+}

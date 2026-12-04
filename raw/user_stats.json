@@ -1,0 +1,38 @@
+{
+  "data": {
+    "all_time_pnl": {
+      "cashflow_net": null,
+      "deposits": null,
+      "economic_pnl": 523999.866091,
+      "fees": -40389.27354,
+      "fees_paid": -40389.27354,
+      "fees_refunded": 0.0,
+      "maker_rebate": 0.0,
+      "position_pnl": 511818.586491,
+      "realized_combo_pnl": 0.0,
+      "realized_lp_pnl": 0.0,
+      "realized_market_pnl": 517972.760414,
+      "realized_pnl": 517972.760414,
+      "referral_income": 0.0,
+      "reward_income": 0.0,
+      "settled_pnl": 530154.040014,
+      "source_block": 98422166,
+      "sponsored_income": 0.0,
+      "taker_rebate": 12181.2796,
+      "timestamp": 1796338738,
+      "trade_count": 2930,
+      "trade_pnl": 552207.860031,
+      "unrealized_pnl": -6154.173923,
+      "volume": 3407422.799682,
+      "volume_usdc": 1670521.980274,
+      "wallet_income": 12181.2796,
+      "withdrawals": null,
+      "yield_income": 0.0
+    },
+    "biggest_win": 167047.241471,
+    "join_date": 1791290043,
+    "proxy_wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+    "trades": 2005,
+    "views": 2200
+  }
+}
